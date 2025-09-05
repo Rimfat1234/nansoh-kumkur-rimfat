@@ -1,0 +1,105 @@
+:root {
+  --bg: #ffffff83;
+  --text: #222;
+  --primary: #032585;
+  --secondary: #05065a;
+}
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  transition: 0.3s ease;
+}
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 50px;
+  background: var(--secondary);
+  color: white;
+  position: fixed;
+  width: 100%;
+  top: 0;
+  z-index: 1000;
+}
+
+.logo { font-size: 22px; font-weight: bold; }
+nav ul { list-style: none; display: flex; gap: 25px; }
+nav ul li { cursor: pointer; transition: color 0.3s; }
+nav ul li:hover { color: gold; }
+.toggle-btn { cursor: pointer; font-size: 20px; }
+
+/* Sections */
+section { padding: 100px 50px 50px; }
+
+/* Hero */
+.hero { display: flex; align-items: center; justify-content: space-between; gap: 40px; }
+.hero img { width: 250px; height: 250px; border-radius: 2rem; object-fit: cover; 
+  border: 6px solid var(--primary); box-shadow: 0 8px 20px rgba(0,0,0,0.2); }
+.hero-text h2 { font-size: 38px; margin-bottom: 5px;}
+.hero-text h3 { font-size: 22px; margin-bottom: 15px; color: var(--primary); }
+.hero-text button { padding: 12px 25px; background: var(--primary);
+   border: none; color: white; border-radius: 8px; cursor: pointer; transition: 0.3s; }
+.hero-text button:hover { background: #e85c37; }
+
+/* Social icons */
+.socials { margin: 15px 0; }
+.socials a { color: var(--secondary); font-size: 22px; margin: 0 10px; transition: 0.3s; }
+.socials a:hover { color: var(--primary); }
+
+/* Skills */
+.skill-bar { margin-bottom: 20px; }
+.skill-bar p { margin: 0 0 8px; font-weight: bold; }
+.bar { background: #ddd; border-radius: 20px; overflow: hidden; }
+.bar span { display: block; background: var(--primary); color: white; text-align: right; 
+  padding: 5px; border-radius: 20px; animation: grow 2s ease-out; }
+@keyframes grow { from { width: 0; } }
+#education{padding: 19%;}
+
+ img{ margin-left: 75%;}
+
+/* Cards */
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; }
+.card { background: rgb(2, 0, 110); color: white; padding: 20px; border-radius: 12px;  margin: 10px;
+   box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+   transition: transform 0.3s; text-align: center; }
+.card:hover { transform: translateY(-10px); }
+.btn { display: inline-block; margin-top: 10px; padding: 10px 15px; background: rgb(255, 255, 255); 
+  color: black; border-radius: 6px; text-decoration: none; transition: 0.3s; }
+.btn:hover { background: gold; }
+
+/* Contact */
+form { max-width: 500px; margin: auto; display: flex; flex-direction: column; gap: 15px; }
+form input, form textarea { padding: 12px; border: 1px solid #ccc; border-radius: 8px; }
+form button { padding: 12px; background: var(--secondary); border: none; color: white;
+   border-radius: 8px; cursor: pointer; transition: 0.3s; }
+form button:hover { background: var(--primary); }
+
+/* Footer */
+footer { text-align: center; padding: 20px; background: var(--secondary); color: white; }
+
+/* Dark Mode */
+body.dark { background: #121212; color: #f1f1f1; }
+body.dark header, body.dark footer { background: #1f1f1f; }
+body.dark .card { background: #1e1e1e; color: white; }
+body.dark .socials a { color: white; }
+
+@media (max-width: 900px) {
+  header {
+    font-size: 12px;
+    align-items: center;
+  }
+.logo{
+  margin-left: -32px;
+}
+nav{
+  margin-left: -60px;
+}
+.hero img{
+margin-left: 25%;
+}
+}

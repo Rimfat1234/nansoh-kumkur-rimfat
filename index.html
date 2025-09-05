@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nansoh| Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- AOS Animation Library -->
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+  <!-- FontAwesome for Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h1 class="logo">MyPortfolio</h1>
+    <nav>
+      <ul>
+
+        <li onclick="scrollToSection('about')">About</li>
+        <li onclick="scrollToSection('services')">Services</li>
+        <li onclick="scrollToSection('skills')">Skills</li>
+        <li onclick="scrollToSection('education')">Education</li>
+        <li onclick="scrollToSection('projects')">Projects</li>
+        <li onclick="scrollToSection('contact')">Contact</li>
+
+      </ul>
+    </nav>
+    <div class="toggle-btn" onclick="toggleMode()">🌙</div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="about">
+    <div class="hero-text" data-aos="fade-right">
+       <img src="/images/rimz.png" alt="My Photo" data-aos="fade-left">
+       <h1>ABOUT ME</h1>
+      <h3>Hi, I’m <span class="highlight">Nansoh kumkur </span> 👋</h3>
+      <h1>✨ Creative Frontend Developer</h1>
+I design and build modern, interactive, and user-focused web experiences,
+<br> blending creativity with technology 
+to craft digital products that truly stand out.
+<br> With hands-on IT experience at Blue House Technologies,<br>
+ I’ve worked on real-world projects that sharpened my skills in frontend development, 
+<br> responsive design, and user engagement. Passionate about continuous learning, 
+<br> I strive to deliver impactful, responsive, 
+and visually stunning solutions that leave lasting impressions.
+      <div class="socials">
+        <a href="https://github.com/Rimfat1234" target="_blank"><i class="fab fa-github"></i></a>
+        <a href="https://linkedin.com/in/yourusername" target="_blank"><i class="fab fa-linkedin"></i></a>
+        <a href="https://twitter.com/yourusername" target="_blank"><i class="fab fa-twitter"></i></a>
+        <a href="https://instagram.com/yourusername" target="_blank"><i class="fab fa-instagram"></i></a>
+      </div>
+      <button onclick="scrollToSection('contact')">Hire Me</button>
+    </div>
+   
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" data-aos="fade-up">
+    <h2>⚡ Skills</h2>
+    <div class="skill-bar">
+      <p>HTML</p>
+      <div class="bar"><span style="width: 95%">95%</span></div>
+    </div>
+    <div class="skill-bar">
+      <p>CSS</p>
+      <div class="bar"><span style="width: 90%">90%</span></div>
+    </div>
+    <div class="skill-bar">
+      <p>JavaScript</p>
+      <div class="bar"><span style="width: 85%">85%</span></div>
+    </div>
+    <div class="skill-bar">
+      <p>React</p>
+      <div class="bar"><span style="width: 80%">80%</span></div>
+    </div>
+    <div class="skill-bar">
+      <p>Python (Backend)</p>
+      <div class="bar"><span style="width: 75%">75%</span></div>
+    </div>
+  </section>
+
+  <!-- Education -->
+  <section id="education" data-aos="fade-up">
+    <h2>🎓 Educational Background</h2>
+    <div class="card">
+      <h3>PRIMARY SCHOOL</h3>
+      I started my primary school in pillot
+      <p>Primary school Kensong, 
+        i obtained my first leaving certificate from 2006-20012</p>
+    </div>
+    <div class="card">
+      <h3>SECONDARY EDCATION LEVEL</h3>
+      <p>Foundation Secondary School, Dadur Langtang north. from te year 2012-2018.</p>
+    </div>
+    <div class="card">
+      <h3>UNIVERSITY LEVEL/ TERTIERY EDUCATION LEVEL</h3>
+      <p>BSC, Computer Science. lateau state University Bokkos</p>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" data-aos="fade-up">
+    <h2>💼 Services</h2>
+    <div class="grid">
+      <div class="card">Frontend Development</div>
+      <div class="card">Backend Development</div>
+      <div class="card">Cybersecurity (Ethical Hacking)</div>
+      <div class="card">AI Chatbot Development</div>
+    </div>
+     <div class="grid">
+      <div class="card">Problems Solving</div>
+      <div class="card">Graphic Design</div>
+      <div class="card">Virtual Assistance</div>
+      <div class="card">Freelancing/Digital marketing</div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" data-aos="fade-up">
+    <h2>🚀 Projects</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>e-commerce</h3>
+        <p>React + TMDB API</p>
+        <a href="https://e-commrce-six.vercel.app" target="_blank" class="btn">View Project</a>
+      </div>
+      <div class="card">
+        <h3>community bridge</h3>
+        <p>Fullstack (React + Python)</p>
+        <a href="https://communit-bridge.vercel.app" target="_blank" class="btn">View Project</a>
+      </div>
+      <div class="card">
+        <h3>recipe app</h3>
+        <p>React Native + Expo</p>
+        <a href="https://github.com/yourusername/ai-chatbot" target="_blank" class="btn">View Project</a>
+      </div>
+      <div class="card">
+        <h3>Delivery website</h3>
+        <p>Web + Mobile Integration</p>
+        <a href="https://delivery-site-ruddy.vercel.app" target="_blank" class="btn">View Project</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" data-aos="fade-up">
+    <h2>📬 Contact Me</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Your Message" rows="5" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 NANSOH KUMKUR RIMFAT. All Rights Reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script>AOS.init();</script>
+</body>
+</html>
